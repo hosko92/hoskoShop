@@ -1,0 +1,6 @@
+{
+  "name": "hoskoShop",
+  "description": "Complete bilingual Arabic/English shop management dashboard for products, sales, inventory, expenses, customer and supplier debts, and financial reports in IQD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
